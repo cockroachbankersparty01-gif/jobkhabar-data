@@ -2,7 +2,7 @@
 
 **Effective date:** 15 December 2026
 
-JobKhabar ("the app", "we"), formerly JobKhabar, is an independent app that shows Indian government job openings, exam dates, admit cards, answer keys and results collected from official recruitment websites, and private-sector job openings for professionals collected from public company and job-listing pages. It is **not a government app**, is **not a recruiter**, and is not affiliated with any government body or with the companies listed. This policy explains what information the app handles and why. It applies to the JobKhabar Android app and its web version.
+JobKhabar ("the app", "we") is an independent app made by Rezylo (formerly JOB Alert). It shows Indian government job openings, exam dates, admit cards, answer keys and results collected from official recruitment websites, and private-sector job openings for professionals collected from public company and job-listing pages. It is **not a government app**, is **not a recruiter**, and is not affiliated with any government body or with the companies listed. This policy explains what information the app handles and why. It applies to the JobKhabar Android app and its web version.
 
 ## 1. Summary
 - There is **no sign-up, login or account**.
@@ -41,4 +41,4 @@ Under applicable law, including India's Digital Personal Data Protection Act, 20
 If this policy changes, the new version will be published at this address with a new effective date.
 
 ## 10. Contact and grievances
-For privacy questions, corrections or complaints, use the developer email address shown on the app's Google Play page, or open an issue at https://github.com/cockroachbankersparty01-gif/jobkhabar-data/issues.
+Data controller: Rezylo, the developer of JobKhabar. For privacy questions, corrections or complaints, use the developer email address shown on the app's Google Play page, or open an issue at https://github.com/cockroachbankersparty01-gif/jobkhabar-data/issues.
