@@ -24,6 +24,7 @@ body{display:flex;flex-direction:column;background:var(--paper);color:var(--ink)
 .name{font-family:var(--display);font-weight:900;font-size:1.45rem;letter-spacing:-.01em;line-height:1}
 .name b{color:var(--saffron2);font-weight:900}
 .tag{font-size:.74rem;color:#c9d2ea;margin-top:2px}
+.byr{font-family:inherit;font-size:.62rem;font-weight:800;letter-spacing:.02em;color:#14213D;background:#FFB020;padding:3px 7px;border-radius:99px;margin-left:7px;vertical-align:3px;white-space:nowrap}
 #seg{display:flex;gap:4px;max-width:860px;margin:10px auto 0}
 #seg button{flex:1;border:0;background:transparent;color:#c9d2ea;font:600 1rem var(--body);padding:9px 6px 10px;border-radius:12px 12px 0 0;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:7px}
 #seg button[aria-selected="true"]{background:var(--paper);color:var(--ink)}
@@ -74,6 +75,8 @@ body.welcoming #bar,body.welcoming #frames{display:none}
 #splash .w2{animation:sp-wv .9s ease-out .95s 1}
 #splash .nm{font-family:var(--display);font-weight:900;font-size:2.2rem;color:#fff;margin-top:18px;opacity:0;transform:translateY(14px);animation:sp-up .45s ease-out 1.3s forwards;letter-spacing:-.01em}
 #splash .nm b{color:var(--saffron2);font-weight:900}
+#splash .by{position:absolute;bottom:42px;left:0;right:0;text-align:center;color:#9aa6c8;font-size:.8rem;opacity:0;animation:sp-up .45s ease-out 1.0s forwards}
+#splash .by b{display:block;color:#fff;font-family:var(--display);font-weight:900;font-size:1.05rem;letter-spacing:.22em;margin-top:2px}
 #splash .tg{color:#c9d2ea;font-size:.95rem;margin-top:4px;opacity:0;animation:sp-up .45s ease-out 1.6s forwards}
 @keyframes sp-pop{to{opacity:1;transform:scale(1)}}
 @keyframes sp-ring{0%,100%{transform:rotate(0)}10%{transform:rotate(18deg)}25%{transform:rotate(-16deg)}40%{transform:rotate(12deg)}55%{transform:rotate(-9deg)}70%{transform:rotate(5deg)}85%{transform:rotate(-2deg)}}
@@ -108,6 +111,7 @@ body.welcoming #bar,body.welcoming #frames{display:none}
   </svg>
   <div class="nm">Job<b>Khabar</b></div>
   <div class="tg">Har job ki khabar</div>
+  <div class="by">from<b>REZYLO</b></div>
 </div>
 <script>
 // the opening animation plays once per app start, then fades away (tap to skip)
@@ -134,7 +138,7 @@ setTimeout(done,2300);sp.addEventListener("click",done);})();
   <circle cx="402" cy="118" r="44" fill="#16A34A"/>
   <path d="M402 92 v34" stroke="#fff" stroke-width="13" stroke-linecap="round"/>
   <circle cx="402" cy="146" r="7.5" fill="#fff"/></svg>
-    <div><div class="name">Job<b>Khabar</b></div><div class="tag">Har job ki khabar · by Rezylo</div></div>
+    <div><div class="name">Job<b>Khabar</b><span class="byr">by Rezylo</span></div><div class="tag">Har job ki khabar</div></div>
     <button id="bellBtn" hidden aria-label="Job alerts"><span aria-hidden="true">🔔</span><span id="bellTxt">Alerts off</span></button>
   </div>
   <div id="seg" role="tablist" aria-label="Job type">
